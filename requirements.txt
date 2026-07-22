@@ -1,0 +1,12 @@
+pyautogui
+psutil
+pygetwindow
+requests
+pywhatkit
+edge-tts
+pygame
+SpeechRecognition
+pyperclip
+google-generativeai
+python-dotenv
+winsound

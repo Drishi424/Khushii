@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.env/
+
+# Environment variables
+.env
+
+# Screenshots
+screenshots/
+
+# VS Code
+.vscode/
+
+# Temporary files
+temp_voice.mp3
+
+# Data (optional)
+# data/*.json
